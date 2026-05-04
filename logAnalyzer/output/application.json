@@ -1,0 +1,6 @@
+{
+  "ERROR" : 2,
+  "INFO" : 3,
+  "WARNING" : 2,
+  "DEBUG" : 1
+}
